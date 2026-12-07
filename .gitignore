@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.envrc
+
+# Django 로컬 데이터 (DB, 업로드 이미지, 정적 수집, 커버리지 결과)
+db.sqlite3
+db.sqlite3-journal
+PhotoBlogServer/media/blog_image/20*/
+PhotoBlogServer/media/images/20*/
+**/media/intruder_image/
+/PhotoBlogServer/static/
+htmlcov/
+.coverage
+request.txt
+
+# 자격증명·토큰 (값은 저장소에 두지 않음)
+.local-credentials*
+.pa-*
+*credentials*
+*.token
+
+# YOLOv5 실행 결과·가중치
+YOLOv5/runs/
+YOLOv5/outbox/
+*.pt
+*.onnx
+
+# Android 빌드 결과·로컬 설정
+PhotoViewer/.gradle/
+PhotoViewer/build/
+PhotoViewer/app/build/
+local.properties
+*.apk
+*.jks
+*.keystore
+
+.DS_Store
+.idea/
